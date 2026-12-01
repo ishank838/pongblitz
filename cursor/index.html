@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>PongBlitz</title>
+  <meta name="description" content="PongBlitz is a neon Pong game in the browser. First to 7. Easy, medium, or hard bot." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Replace the label inside each ad slot with an AdSense <ins>. Slot size stays put. -->
+  <div id="ad-top" class="ad ad-leaderboard" aria-label="Advertisement">
+    <span class="ad-label">Advertisement · 728×90</span>
+  </div>
+
+  <header class="masthead">
+    <h1 class="wordmark"><span class="cyan">PONG</span><span class="magenta">BLITZ</span></h1>
+    <p class="tagline">Classic arcade. Neon soul.</p>
+  </header>
+
+  <main class="layout">
+    <aside id="ad-left" class="ad ad-skyscraper" aria-label="Advertisement">
+      <span class="ad-label ad-label-vertical">Advertisement · 160×600</span>
+    </aside>
+
+    <section class="stage" aria-label="Pong game">
+      <div class="scoreboard">
+        <div class="side side-you">
+          <span class="who">You</span>
+          <span class="points" id="player-score">0</span>
+        </div>
+        <div class="mid">
+          <span class="rally" id="rally-line">First to 7</span>
+          <span class="record" id="record-line">Wins 0 · Losses 0</span>
+        </div>
+        <div class="side side-bot">
+          <span class="points" id="bot-score">0</span>
+          <span class="who">Bot</span>
+        </div>
+      </div>
+
+      <div class="board">
+        <canvas id="pong-canvas" width="800" height="500" aria-label="Pong court"></canvas>
+        <div class="overlay" id="game-overlay">
+          <div class="overlay-card">
+            <h2 class="overlay-title" id="overlay-title">PONG<span class="accent">BLITZ</span></h2>
+            <p class="overlay-sub" id="overlay-sub">W, S, or the arrow keys move your paddle. First to 7 takes the match.</p>
+            <div class="diffs" id="difficulty-row">
+              <button type="button" class="diff" id="diff-easy" data-diff="easy" aria-pressed="false">Easy</button>
+              <button type="button" class="diff is-on" id="diff-medium" data-diff="medium" aria-pressed="true">Medium</button>
+              <button type="button" class="diff" id="diff-hard" data-diff="hard" aria-pressed="false">Hard</button>
+            </div>
+            <p class="diff-copy" id="diff-desc">Bot tracks at moderate speed with a slight delay. Beat it with well-placed corner shots.</p>
+            <button type="button" class="play" id="start-btn">Start game</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="hints">
+        <span><kbd>W</kbd><kbd>S</kbd> or <kbd>↑</kbd><kbd>↓</kbd> move</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span><kbd>P</kbd> pause</span>
+        <span class="dot" aria-hidden="true"></span>
+        <button type="button" id="hint-sound" aria-pressed="true">🔊 Sound ON</button>
+      </p>
+    </section>
+
+    <aside id="ad-right" class="ad ad-skyscraper" aria-label="Advertisement">
+      <span class="ad-label ad-label-vertical">Advertisement · 160×600</span>
+    </aside>
+  </main>
+
+  <div id="ad-mobile" class="ad ad-rect" aria-label="Advertisement">
+    <span class="ad-label">Advertisement · 300×250</span>
+  </div>
+
+  <div id="ad-bottom" class="ad ad-leaderboard" aria-label="Advertisement">
+    <span class="ad-label">Advertisement · 728×90</span>
+  </div>
+
+  <footer class="colophon">PongBlitz — a free browser game</footer>
+  <script src="game.js"></script>
+</body>
+</html>

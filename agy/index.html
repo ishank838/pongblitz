@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PongBlitz — Play Pong Online Free</title>
+  <meta name="description" content="Play PongBlitz — a free classic Pong game in your browser. Challenge the bot on Easy, Medium, or Hard difficulty. No download needed." />
+  <meta name="keywords" content="pong game, free pong, browser pong, online pong, classic arcade game" />
+  <meta property="og:title" content="PongBlitz — Play Pong Online Free" />
+  <meta property="og:description" content="Classic Pong with a modern neon twist. Play against a bot on 3 difficulty levels." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       TOP LEADERBOARD AD SLOT [728×90]
+       Replace contents with your AdSense <ins> tag
+  ═══════════════════════════════════════════════ -->
+  <div id="ad-top" class="ad-slot ad-leaderboard" aria-label="Advertisement">
+    <span class="ad-label">Advertisement · 728×90</span>
+  </div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-pong">PONG</span><span class="logo-blitz">BLITZ</span>
+    </div>
+    <p class="tagline">Classic arcade. Neon soul.</p>
+  </header>
+
+  <!-- MAIN LAYOUT: sidebars + game -->
+  <main class="game-wrapper" role="main">
+
+    <!-- ═══════════════════════════════════════════════
+         LEFT SKYSCRAPER AD SLOT [160×600]
+         Replace contents with your AdSense <ins> tag
+    ═══════════════════════════════════════════════ -->
+    <aside id="ad-left" class="ad-slot ad-skyscraper" aria-label="Advertisement">
+      <span class="ad-label ad-label-vertical">Advertisement · 160×600</span>
+    </aside>
+
+    <!-- GAME SECTION -->
+    <section class="game-section" aria-label="Pong Game">
+
+      <!-- Score panel -->
+      <div class="score-panel">
+        <div class="score-block score-player">
+          <span class="score-label">YOU</span>
+          <span class="score-value" id="player-score">0</span>
+        </div>
+        <div class="score-center">
+          <span class="score-to">FIRST TO 7</span>
+          <span class="score-sep">·</span>
+        </div>
+        <div class="score-block score-bot">
+          <span class="score-value" id="bot-score">0</span>
+          <span class="score-label">BOT</span>
+        </div>
+      </div>
+
+      <!-- Canvas wrapper (glow border) -->
+      <div class="canvas-wrapper" id="canvas-wrapper">
+        <canvas id="pong-canvas" width="800" height="500" role="img" aria-label="Pong game canvas"></canvas>
+
+        <!-- Overlay: shown before game start / after game ends -->
+        <div class="game-overlay" id="game-overlay">
+          <div class="overlay-content">
+            <h1 class="overlay-title" id="overlay-title">PONG<span class="overlay-title-accent">BLITZ</span></h1>
+            <p class="overlay-sub" id="overlay-sub">Use W/S or ↑/↓ to control your paddle</p>
+            <div class="difficulty-row" id="difficulty-row">
+              <button class="diff-btn" id="diff-easy"   data-diff="easy"   aria-pressed="false">EASY</button>
+              <button class="diff-btn active" id="diff-medium" data-diff="medium" aria-pressed="true">MEDIUM</button>
+              <button class="diff-btn" id="diff-hard"   data-diff="hard"   aria-pressed="false">HARD</button>
+            </div>
+            <div class="diff-desc" id="diff-desc">
+              Bot tracks ball at <strong>moderate speed</strong> with a slight delay. Beat it with well-placed corner shots.
+            </div>
+            <button class="start-btn" id="start-btn" aria-label="Start game">▶ START GAME</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls hint -->
+      <div class="controls-hint">
+        <span class="hint-item"><kbd>W</kbd><kbd>S</kbd> or <kbd>↑</kbd><kbd>↓</kbd> — Move paddle</span>
+        <span class="hint-sep">·</span>
+        <span class="hint-item"><kbd>P</kbd> — Pause</span>
+        <span class="hint-sep">·</span>
+        <span class="hint-item" id="hint-sound">🔊 Sound ON</span>
+      </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+         RIGHT SKYSCRAPER AD SLOT [160×600]
+         Replace contents with your AdSense <ins> tag
+    ═══════════════════════════════════════════════ -->
+    <aside id="ad-right" class="ad-slot ad-skyscraper" aria-label="Advertisement">
+      <span class="ad-label ad-label-vertical">Advertisement · 160×600</span>
+    </aside>
+
+  </main>
+
+  <!-- MOBILE AD SLOT [300×250] — hidden on desktop -->
+  <div id="ad-mobile" class="ad-slot ad-medium-rect" aria-label="Advertisement">
+    <span class="ad-label">Advertisement · 300×250</span>
+  </div>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <p>PongBlitz — A free browser game &nbsp;|&nbsp; Built with ❤️ and Canvas 2D</p>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════
+       BOTTOM LEADERBOARD AD SLOT [728×90]
+       Replace contents with your AdSense <ins> tag
+  ═══════════════════════════════════════════════ -->
+  <div id="ad-bottom" class="ad-slot ad-leaderboard" aria-label="Advertisement">
+    <span class="ad-label">Advertisement · 728×90</span>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

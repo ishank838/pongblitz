@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pongblitz",
+  "compatibility_date": "2026-12-01",
+  // Folder uploaded on deploy. deploy.mjs sets this from deploy.config.json.
+  "assets": {
+    "directory": "./cursor"
+  }
+}
